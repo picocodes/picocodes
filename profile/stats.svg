@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">picocodes&#39; GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 39, Total Commits  (last year) : 1234, Total PRs: 188, Total Issues: 259, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 39, Total Commits  (last year) : 1249, Total PRs: 188, Total Issues: 259, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 63.136169575602466;
+        stroke-dashoffset: 63.080427689377196;
       }
     }
   
